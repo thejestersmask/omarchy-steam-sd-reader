@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "thejestersmask.steam-sd-reader",
+  "name": "Steam SD Reader",
+  "version": "1.0.0",
+  "author": "thejestersmask",
+  "license": "MIT",
+  "description": "Recognize SD cards and SD card readers with Steam games installed, catalog libraries across multiple cards, launch games via Steam, and manage Steam libraryfolders.vdf links.",
+  "keepLoaded": true,
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Steam SD Reader",
+    "description": "Live SD card reader Steam game scanner, multi-card catalog, one-click launcher, and Steam library integration.",
+    "category": "Hardware",
+    "aliases": [
+      "steam",
+      "sd",
+      "sdcard",
+      "sd-reader",
+      "reader",
+      "games",
+      "storage"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "includeUsb": true,
+      "hideRuntimeTools": true,
+      "notifyOnInsert": true,
+      "autoLinkSteam": false,
+      "showBarCount": true
+    },
+    "schema": [
+      {
+        "key": "includeUsb",
+        "type": "boolean",
+        "label": "Detect USB SD card readers & removable drives",
+        "defaultValue": true
+      },
+      {
+        "key": "hideRuntimeTools",
+        "type": "boolean",
+        "label": "Hide Proton & Steam Linux Runtime entries",
+        "defaultValue": true
+      },
+      {
+        "key": "notifyOnInsert",
+        "type": "boolean",
+        "label": "Notify when a Steam SD card is inserted",
+        "defaultValue": true
+      },
+      {
+        "key": "autoLinkSteam",
+        "type": "boolean",
+        "label": "Automatically link inserted cards in Steam libraryfolders.vdf",
+        "defaultValue": false
+      },
+      {
+        "key": "showBarCount",
+        "type": "boolean",
+        "label": "Show mounted game count in the top bar",
+        "defaultValue": true
+      }
+    ]
+  }
+}
